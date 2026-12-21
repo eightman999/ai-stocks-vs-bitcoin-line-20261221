@@ -1,9 +1,6 @@
 import os
 
-LINE = (
-    "AI stocks win the next 12 months: Bitcoin trades on belief, "
-    "but AI companies are turning belief into invoices, chips and cash flow every quarter."
-)
+LINE = "AI stocks beat Bitcoin this year: Bitcoin needs believers, but AI firms are converting belief into chips, invoices and cash flow every single quarter."
 
 
 def main() -> None:
